@@ -36,4 +36,4 @@ Marcamos uno a uno todos los canales o podemos valernos de las teclas "Shift + C
 
 URL's Logotipos.
 --------------------------------------------------------------------------------------------------------------------
-https://github.com/sergio-faraldo/Logotipos-TV/raw/master/main/transparentes/%C.png
+https://github.com/sergio-faraldo/Logotipos-TV/raw/master/logos/%C.png
