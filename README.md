@@ -4,6 +4,8 @@ El proyecto siguiente está orientado a la creación de los logotipos oficiales 
 
 Estos logotipos dado que representan a canales registrados no son propiedad visual del creador, el creador sólo es reconocido como usuario editor y por lo tanto no tienen ningún derecho sobre el mismo.
 
+Principalmente están los de la provincia de Pontevedra y alguno de Portugal. Quedan algunos de otras zonas de españa que no he eliminado, pero no garantizo que tengan el nombre correcto
+
 En caso de fuerza mayor, dichos logotipos pueden verse alterados o eliminados sin previo aviso.
 --------------------------------------------------------------------------------------------------------------------
 Este proyecto está pensado para poder ofrecer a los usuarios una forma fácil y sencilla de colocar en sus canales de TV los logos oficiales, ya sea para sistemas como KODI, MyTV, Plex y otros utilizando TVHeadend.
@@ -11,6 +13,9 @@ Este proyecto está pensado para poder ofrecer a los usuarios una forma fácil y
 Se facilitarán las URL de acceso directo a todas las bibliotecas en las que trabajamos, con el fin de enlazarlas desde TVHeadend.
 
 Si lo desea, puede descargar uno a uno todos los logotipos y enlazarlos manualmente desde su propio disco duro, si opta por esta opción sus logotipos no se actualizarán automáticamente y deberá realizar una actualización manualmente.
+
+> [!NOTE]
+> Este repo asume que has seleccionado "Tidy the channel name such as removing trailing HD text" al convertir los servicios en canales (al pulsar Map services > Map all services/Map selected services). No hay logos con "HD" o "UHD" al final del nombre
 
 Instalación de las URL's para los logotipos bajo TVHeadend:
 --------------------------------------------------------------------------------------------------------------------
@@ -20,7 +25,7 @@ Instalación de las URL's para los logotipos bajo TVHeadend:
 
 2- En donde dice: "Channel icon path" Indicaremos la URL de los iconos. (URL's Proporcionadas al final)
 
-3- En el campo: "Channel icon name scheme" marcaremos "No scheme" para adaptarlo a este repositorio.
+3- En el campo: "Channel icon name scheme" marcaremos "All lower-case" para adaptarlo a este repositorio.
 El resto de opciones las dejaremos tal cual están y en la parte superior iquierda pulsaremos en "SAVE" para que los cambios tengan efecto.
 
 -Ahora vamos a: "Configuration --> General --> Image cache" en este menú marcaremos "Enabled" y "Ignore invalid SSL certificate" el resto lo dejamos tal cual está por defecto y volvemos a darle a "Save" para guardar los cambios.
@@ -31,10 +36,4 @@ Marcamos uno a uno todos los canales o podemos valernos de las teclas "Shift + C
 
 URL's Logotipos.
 --------------------------------------------------------------------------------------------------------------------
-1- DVB-T o TDT: https://github.com/ricargr/Logotipos-TV/raw/master/main/transparentes/%C.png
-
--Logos Actualizados el 23 de Marzo de 2019
-
-2- Movistar-TV o IPTV: https://raw.githubusercontent.com/maincenter/Logotipos-TV/master/development/IPTV/MoviStar%2B/%C.png (en desarrollo)
-
--Logos Actualizados el 21 de Diciembre de 2016
+https://github.com/sergio-faraldo/Logotipos-TV/raw/master/main/transparentes/%C.png
